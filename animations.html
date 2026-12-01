@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=|, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div{  height: 100px;
+            width: 100px;
+            /* background-color: rgb(37, 237, 71); */
+            border: 2px, solid green;
+            /* animation-name: animation1;
+            animation-duration: 5s ;
+            animation-iteration-count:infinite ;
+            animation-duration: alternate; */
+            
+            animation: animation1 10s ease-in-out 2s alternate infinite;
+        }
+        @keyframes animation2{
+            from{
+                /* background-color: yellow; */
+                transform: translateX(0px);
+                 transform: translateY(900px);
+                  
+            }
+            to{
+                /* background-color: blue; */
+                 transform: translateX(600px);
+                  transform: translateX(200px);
+                   
+
+            }
+        }
+    @keyframes animation1{
+         from{
+                /* background-color: yellow; */
+                transform: translateX(0px);
+                 transform: translateY(900px);
+                  
+            }
+            to{
+                /* background-color: blue; */
+                 transform: translateX(600px);
+                    transform: translateX(200px);}
+        0%{
+            background-color: aqua;
+        }
+        20%{
+             background-color: rgb(89, 17, 165);
+        }
+        40%{
+            background-color: brown;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="1">
+        box1
+    </div>
+    <div>
+        box2
+    </div>
+    <div>
+        box3
+    </div>
+    <div>
+        box4
+    </div>
+</body>
+</html> 
